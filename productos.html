@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Catálogo - Tienda Chanel</title>
+</head>
+<body>
+  <div class="producto">
+    <h3>calzado sport</h3>
+    <p>variedad de calzado</p>
+    <p class="precio">S/ 120.00</p>
+    <button onclick="agregar('calzado sport')">Agregar al carrito</button>
+  </div>
+
+  <div class="producto">
+    <h3>sandalias</h3>
+    <p>verano</p>
+    <p class="precio">S/70.00</p>
+    <button onclick="agregar('sandalia')">Agregar al carrito</button>
+  </div>
+
+  <script>
+    function agregar(producto) {
+      alert("Has agregado " + producto + " a tu pedido.");
+    }
+  </script>
+</body>
+</html>
